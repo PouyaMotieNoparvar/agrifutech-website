@@ -56,10 +56,10 @@ window.AGRIFUTECH = {
     },
     {
       id: "plan", title: "Plan scenarios", status: "plan",
-      summary: "Weigh options before spending.",
-      detail: "The next increment will let breeders compare alternative plans (different priorities, budgets or trial " +
-        "designs) side by side, with the trade-offs made visible, before choosing one. The goal is more progress from " +
-        "the same budget.",
+      summary: "Weigh options before planting.",
+      detail: "The next increment will let breeders compare alternative plans (different priorities, plot numbers or trial " +
+        "designs) side by side, with the trade-offs made visible, before choosing one. The goal is more progress in " +
+        "the traits that matter, from the same field effort.",
       points: [["Side-by-side scenarios", "plan"], ["Trade-off views", "plan"], ["Randomised field designs", "plan"]]
     }
   ],
