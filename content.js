@@ -10,8 +10,9 @@ window.AGRIFUTECH = {
       summary: "Bring in the programme's data.",
       detail: "Candidate lines and trial results are imported from spreadsheets and data files, with size and format checks. " +
         "Connectors for breeding information systems (BrAPI v2 and REST) are built and tested against test servers; " +
-        "connection to a partner's live system comes with the first pilot.",
-      points: [["Spreadsheet and file import", "ok"], ["BrAPI v2 and REST connectors", "dev"], ["Live link to a partner system", "plan"]]
+        "connection to a partner's live system comes with the first pilot. The aim is to fit the databases, servers and " +
+        "computers a programme already has, not to replace them.",
+      points: [["Spreadsheet and file import", "ok"], ["BrAPI v2 and REST connectors", "dev"], ["Fit with each programme's own systems", "dev"], ["Live link to a partner system", "plan"]]
     },
     {
       id: "harmonise", title: "Harmonise", status: "ok",
@@ -32,10 +33,10 @@ window.AGRIFUTECH = {
     {
       id: "recommend", title: "Recommend", status: "ok",
       summary: "Rank lines and plan the trials.",
-      detail: "Lines are ranked on the breeder's own trait priorities and thresholds, then allocated to sites within the real " +
+      detail: "Line advancement and trial allocation are the first decisions supported. Lines are ranked on the breeder's own trait priorities and thresholds, then allocated to sites within the real " +
         "limits: plots, sites, replicates, check varieties, seed and family caps. Each recommendation explains every line, " +
         "offers alternatives and a sensitivity check, and shows how likely each selection is to truly belong in the top group.",
-      points: [["Explained, constraint-aware selection", "ok"], ["Uncertainty of every pick", "ok"], ["Exact optimisation", "plan"]]
+      points: [["Explained, constraint-aware selection", "ok"], ["Uncertainty of every pick", "ok"], ["Exact optimisation", "plan"], ["More types of breeding decision", "plan"]]
     },
     {
       id: "decide", title: "Decide", status: "ok",
@@ -47,7 +48,7 @@ window.AGRIFUTECH = {
     },
     {
       id: "learn", title: "Learn", status: "ok",
-      summary: "Compare plans with what happened.",
+      summary: "Carry lessons into the next cycle.",
       detail: "What was actually planted and the observed outcomes are linked back to the decision, and predictions are " +
         "compared with results. Past seasons can be replayed as clearly labelled retrospective studies to test how a " +
         "method would have performed.",
@@ -55,9 +56,10 @@ window.AGRIFUTECH = {
     },
     {
       id: "plan", title: "Plan scenarios", status: "plan",
-      summary: "Explore strategies before committing.",
-      detail: "The next increment lets breeders compare alternative strategies (different priorities, budgets or trial " +
-        "designs) side by side on the same frozen data, with the trade-offs made visible, before choosing one.",
+      summary: "Weigh options before spending.",
+      detail: "The next increment will let breeders compare alternative plans (different priorities, budgets or trial " +
+        "designs) side by side, with the trade-offs made visible, before choosing one. The goal is more progress from " +
+        "the same budget.",
       points: [["Side-by-side scenarios", "plan"], ["Trade-off views", "plan"], ["Randomised field designs", "plan"]]
     }
   ],
@@ -74,7 +76,9 @@ window.AGRIFUTECH = {
     { state: "next", when: "Next", title: "Scientific review and first partner pilot",
       text: "Review of the methods with quantitative geneticists, then a pilot season with a breeding programme, run alongside its normal decisions." },
     { state: "next", when: "Later", title: "Scenario planning",
-      text: "Compare alternative breeding strategies side by side before committing to one." },
+      text: "Compare alternative breeding strategies, and their trade-offs, side by side before committing to one." },
+    { state: "next", when: "Later", title: "More breeding decisions",
+      text: "Extend the platform step by step from line advancement and trials to the other decisions of the breeding cycle." },
     { state: "next", when: "Later", title: "Connected platform",
       text: "Live links to breeding information systems, built-in genomic prediction, randomised field designs and automatic outcome capture." }
   ],
